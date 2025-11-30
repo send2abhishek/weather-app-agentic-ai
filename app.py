@@ -46,7 +46,5 @@ def get_weather_forecast(ctx: RunContext,city: str) -> WeatherForecast:
         temp=result["temp"],
     )
 
-
-
 agent_response = weather_agent.run_sync("what is the weather in bangalore ?")
 print(agent_response.output)
